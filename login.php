@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+<h2>Login Page</h2>
+<form method="post" action="login-action.php">
+    <label>Username:</label>
+    <input type="text" name="username" required><br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password" required><br><br>
+
+    <input type="submit" value="Login">
+</form>
+<p style="color:red;"><?php if(isset($error)) echo $error; ?></p>
+</body>
+</html>
